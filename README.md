@@ -19,3 +19,12 @@ Patients can register and book appointments, doctors can accept/confirm visits a
 - **Accept** or **Decline** pending appointment requests
 - Mark a visit **Completed** while attaching a prescription and generating a bill
 - View past patient records and consultation history
+### 🛠️ Admin Portal
+- Central dashboard with key stats (patients, doctors, revenue, pending requests)
+- Manage Patients — search, block/unblock, delete
+- Manage Doctors — add new doctors, search, enable/disable, delete
+- Manage Appointments — filter by status, cancel, delete
+- Manage Billing Records — one accurate receipt per appointment (no duplicates)
+- Manage Prescriptions and Patient Feedback
+- **Export any list to CSV** with one click
+- Every long list is paginated for easy browsing
