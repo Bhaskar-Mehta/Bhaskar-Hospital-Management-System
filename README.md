@@ -65,3 +65,70 @@ hospital-management-system/
 ```
  
 ---
+## ⚙️ Setup & Installation
+ 
+1. **Clone the repository**
+```bash
+   git clone https://github.com/Bhaskar-Mehta/bhaskar-hospital-management-system.git
+```
+ 
+2. **Move the project into your local server's web root**
+   (e.g. `C:\xampp\htdocs\` for XAMPP)
+3. **Import the database**
+   - Open phpMyAdmin (or the MySQL CLI)
+   - Import `hospital-management-system/database.sql`
+   - This creates the `hospital_management` database with all tables and seed data
+4. **Configure the database connection**
+   Open `hospital-management-system/config/db.php` and update:
+```php
+   $DB_HOST = 'localhost';
+   $DB_NAME = 'hospital_management';
+   $DB_USER = 'root';
+   $DB_PASS = '';
+```
+ 
+5. **Run it**
+   Visit:
+```
+   http://localhost/hospital-management-system/
+```
+ 
+---
+ 
+## 🔑 Default Login Credentials
+ 
+| Role   | Username / Email                      | Password     |
+|--------|-----------------------------------------|--------------|
+| Admin  | `admin`                                 | `Admin@123`  |
+| Doctor | `anjali.sharma@bhaskarhms.com`          | `Doctor@123` |
+| Doctor | `ramesh.yadav@bhaskarhms.com`           | `Doctor@123` |
+ 
+> ⚠️ Change these default passwords (or remove the seed accounts) before deploying anywhere public.
+ 
+Patients can self-register from the **Register** page.
+ 
+---
+ 
+## 📸 Screenshots
+ 
+*(Add screenshots of the dashboard, booking page, and admin panel here once available)*
+ 
+---
+ 
+## 📌 Notes
+ 
+- Built with plain PHP and PDO — no framework — so it's easy to read, learn from, and extend.
+- Uses Bootstrap 5 + Bootstrap Icons via CDN, so an internet connection is needed for styling to load properly (or download them locally and update the `<link>` tags in `includes/header.php`).
+- This project was built as part of an AI/ML & web development learning journey.
+---
+ 
+## 📄 License
+ 
+This project is open for educational and personal use. Feel free to fork and build on it.
+ 
+---
+ 
+### 👨‍💻 Author
+ 
+**Bhaskar Mehta**
+[GitHub](https://github.com/Bhaskar-Mehta) · [LinkedIn](#) · [Instagram: @bhaskar__mehta](#)
