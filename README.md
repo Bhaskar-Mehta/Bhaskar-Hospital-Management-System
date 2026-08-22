@@ -14,3 +14,8 @@ Patients can register and book appointments, doctors can accept/confirm visits a
 - View and print prescriptions after a completed visit
 - View and print itemized billing receipts
 - Leave feedback/ratings after a completed appointment
+### 🩺 Doctor Portal
+- Log in and view today's / all appointments
+- **Accept** or **Decline** pending appointment requests
+- Mark a visit **Completed** while attaching a prescription and generating a bill
+- View past patient records and consultation history
