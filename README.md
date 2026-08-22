@@ -48,3 +48,20 @@ Each appointment is guaranteed exactly **one** receipt — `payments.appointment
  
 ---
  
+```
+hospital-management-system/
+├── database.sql              # Import this first — schema + seed data
+├── config/
+│   └── db.php                 # Update DB credentials here
+├── includes/                  # Shared header, footer, and helper functions
+├── assets/css/style.css       # Custom Bootstrap-based styling
+├── index.php                  # Landing page
+├── login.php                  # Unified login (patient / doctor / admin)
+├── register.php               # Patient registration
+├── logout.php
+├── patient/                   # Patient-only pages
+├── doctor/                    # Doctor-only pages
+└── admin/                     # Admin-only pages (includes export.php for CSV)
+```
+ 
+---
