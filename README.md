@@ -37,3 +37,14 @@ Patients can register and book appointments, doctors can accept/confirm visits a
 Each appointment is guaranteed exactly **one** receipt — `payments.appointment_id` is a `UNIQUE` key in the schema, so a patient visiting the same doctor multiple times no longer produces duplicated or blended bills.
  
 ---
+## 🧱 Tech Stack
+ 
+| Layer      | Technology                     |
+|------------|---------------------------------|
+| Backend    | PHP (PDO, prepared statements) |
+| Database   | MySQL                          |
+| Frontend   | Bootstrap 5, Bootstrap Icons   |
+| Auth       | PHP Sessions + bcrypt hashing  |
+ 
+---
+ 
