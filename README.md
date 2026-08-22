@@ -28,3 +28,8 @@ Patients can register and book appointments, doctors can accept/confirm visits a
 - Manage Prescriptions and Patient Feedback
 - **Export any list to CSV** with one click
 - Every long list is paginated for easy browsing
+- ### 🔒 Security
+- Passwords hashed with PHP's `password_hash()` (bcrypt) — never stored or displayed in plain text
+- Admin views never query or expose the `password` column
+- All database queries use prepared statements (PDO) to prevent SQL injection
+- Session-based authentication with role-based access control per portal
